@@ -2,6 +2,10 @@
 
 All notable changes to this marketplace are tracked here. Versions follow a date-based scheme: `YYYY.MM.DD`.
 
+## 2026.11.30
+
+- The plugin icon at `.claude-plugin/icon.png` is the Builder Methods Cascade mark: orange bars and a gold square on the Umber tile, matching the Builder Methods profile icon.
+
 ## 2026.11.16
 
 - **bm-design-system** code templates are Markdown files: each file under `references/` that held TSX, TypeScript, CSS or HTML now holds the same source in a single code block, named after the file it produces (`page/palette.ts.md` produces `palette.ts`). The skill writes the same files into your project as before. This keeps the plugin to text, Markdown, JSON and image files for Claude's plugin directory.
